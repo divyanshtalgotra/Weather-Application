@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+    <div class = "header">
+
+        <div class = "searchBar">
+            <input type="text" id = "city" placeholder="Search city">
+            <button id = "searchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+
+        <div class = "title">
+            Welcome to the weather app
+        </div>
+
+
+    <div class="profile">
+        <button type="button" id="profileBtn" aria-label="Open menu" aria-expanded="false">
+        <i id="icon" class="fa-solid fa-circle-user"></i>
+        </button>
+        <ul id="profileMenu" hidden>
+            <li id = "profileName"></li>
+            <button id = "logOut">Log out</button>
+        </ul>
+    </div>
+
+    </div>
+    </header>
+
+    <main>
+
+    <div class = "temp">
+        <div class = "details">
+            <p id = "time">0.00</p>
+
+            <p id = "loc">Location: City: </p>
+    
+            <div class = "value">
+                <p id = "temp"></p>
+            </div>
+
+        </div>
+
+        <div class = "next">
+            <p id = "heading">Weather Hourly report</p>
+
+            <div class = "time">
+                <div class = "value" id = "T1">20.00</div>
+                <div class = "value">21.00</div>
+                <div class = "value">22.00</div>
+                <div class = "value">23.00</div>
+                <div class = "value">00.00</div>
+                <div class = "value">01.00</div>
+            </div>
+
+            <div class = "time">
+                <div class = "value">Temp: 79C</div>
+                <div class = "value">Temp: 79C</div>
+                <div class = "value">Temp: 79C</div>
+                <div class = "value">Temp: 80C</div>
+                <div class = "value">Temp: 80C</div>
+                <div class = "value">Temp: 79C</div>
+            </div>
+
+
+            <div class = "time">
+                <div class = "value">Rain expected: </div>
+                <div class = "value">Rain expected: </div>
+                <div class = "value">Rain expected: </div>
+                <div class = "value">Rain expected: </div>
+                <div class = "value">Rain expected: </div>
+                <div class = "value">Rain expected: </div>
+            </div>
+
+        </div>
+    </div>
+
+    </main>
+
+    <script src = "app.js"></script>
+</body>
+</html>
