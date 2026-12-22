@@ -1,0 +1,141 @@
+body {
+    background-color: rgb(187, 187, 251);
+}
+
+* {
+    margin: 0px;
+}
+
+.header {
+    background-color: white;
+    height:45px;
+    margin-top: 12px;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: x-large;
+    border-radius: 1rem;
+    display: flex;
+    gap:45px;
+    align-items: center;
+}
+
+.searchBar {
+    color:red;
+    margin-left: 12px;
+    gap:30px;
+}
+
+.title {
+    margin-left:400px;
+    margin-right:auto;
+    font-size:35px;
+    font-family:cursive;
+    color:rgb(120, 37, 132);
+}
+
+#icon:hover{
+    cursor:pointer;
+}
+
+#logOut:hover {
+    cursor:pointer;
+}
+
+#logOut {
+    background-color: black;
+    color:white;
+}
+
+#profileMenu a {
+  display: block;
+  padding: 8px 16px;
+  color: #222;
+  text-decoration: none;
+}
+
+.loc {
+    margin-right: 5px;
+}
+
+input {
+    height:27px;
+    border-radius: 1rem;
+    border:none;
+}
+
+/* .title:hover {
+    color:rgb(96, 237, 75);
+    text-decoration: underline;
+    font-family: 'Times New Roman', Times, serif;
+} */
+
+.temp {
+    display: flex;
+    gap:100px;
+    margin-left: 25px;
+}
+
+.details {
+    background-color: rgba(255, 255, 255, 0.5);
+    margin-top: 27px;
+    height: 130px;
+    width:400px;
+    border-radius: 3%;
+    opacity: 0.8;
+    border:2px solid black;
+
+
+    #time {
+        font-size: xx-large;
+    }
+
+    #date {
+        font-size: xx-large;
+    }
+    
+    i {
+        margin-top: 25px;
+        display: flex;
+        margin-left: 25px;
+        font-size: xxx-large;
+    }
+
+}
+
+.value {
+    display: flex;
+    margin-top:45px;
+    font-size: 100px;
+    text-align: center;
+}
+
+.next {
+    margin-top: 30px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.5);
+    height:400px;
+    width:100%;
+    margin-right:32px; 
+    opacity: 0.8;
+    border-radius: 1rem; 
+    border:2px solid black;
+
+    #heading {
+        font-size: 32px;
+    }
+}
+
+.time {
+    display: flex;
+    justify-content: space-evenly;
+    gap:45px;
+}
+
+.value {
+    font-size:25px;
+}
+
+.next:hover , .details:hover{
+    border:6px solid green;
+    opacity : 0.3;
+}
