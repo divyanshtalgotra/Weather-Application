@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather app</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    
+    <div class = "heading">
+        Welcome to the weather App
+    </div>
+
+
+    <div class = "login">
+        <form class = "content-box">
+                <input id = "Name" placeholder="Enter your name" required>
+                <br><br>
+                <input id = "email" placeholder="Enter your email " type = "email" required>
+                <br><br>
+                <br><br>
+                <button id = "button">Submit</button>
+            </form>
+    </div>
+
+</body>
+<script>
+    document.querySelector(".content-box").addEventListener("submit", (e)=> {
+        e.preventDefault();
+        localStorage.setItem("userEmail", document.querySelector("#email").value.trim());
+        window.location.href = "weather.html";
+    });
+
+</script>
+</html>
